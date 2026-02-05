@@ -1,0 +1,46 @@
+{
+  "timestamp": "20260205_083355",
+  "feature_cols": [
+    "log_ret",
+    "atr_rel_feat",
+    "vol_rel",
+    "volatility_rel",
+    "cvd_50",
+    "cvd_200",
+    "cvd_momentum",
+    "RSI_slope",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "HTF_trend",
+    "HTF_strength",
+    "symbol_code"
+  ],
+  "label_mapping": {
+    "0": "SHORT",
+    "1": "NEUTRAL",
+    "2": "LONG"
+  },
+  "classifier_metrics": {
+    "accuracy": 0.4098527171152869,
+    "f1_weighted": 0.4123346663999594,
+    "f1_macro": 0.40579820607949935,
+    "precision_weighted": 0.43927851196160583,
+    "recall_weighted": 0.4098527171152869
+  },
+  "regressor_metrics": {
+    "rmse": 0.015472692712076156,
+    "mae": 0.010187511108965968,
+    "r2": 0.13305230618604091
+  },
+  "classifier_path": "models\\classifier_20260205_083355.pkl",
+  "regressor_path": "models\\regressor_20260205_083355.pkl",
+  "training_config": {
+    "use_smote": false,
+    "smote_strategy": null,
+    "test_size_ratio": 0.15,
+    "n_trials": 50,
+    "random_state": 42
+  }
+}

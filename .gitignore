@@ -1,5 +1,2 @@
 /venv
-*.csv
-*.db
-/models
 /dump
